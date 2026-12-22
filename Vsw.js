@@ -5,7 +5,7 @@ const urlsToCache = [
   'Vapp.js',
   'Vdata.js',
   'Vmanifest.json',
-  'vc.png'
+  'VC1.png'
 ];
 
 // Install Service Worker
